@@ -1,0 +1,10 @@
+
+body {
+  background: linear-gradient(
+   to bottom right,   /* Direction from top-left to bottom-right */
+    #adf9a4 0%,        /* Light green on top-left */
+    #adf9a4 25%,       /* Keep light green strong in top-left */
+    #599552 75%,       /* Transition to darker green towards right */
+    #599552 100%  
+  );
+}
